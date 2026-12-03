@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIZUKI — Contact &amp; Reservations</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/logo_mizuki.png" type="image/png">
+</head>
+
+<body>
+    <!-- Header with circular logo on the left and centered navigation links -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="assets/img/logo_mizuki.png" alt="Mizuki Kaiseki & Cuisine">
+            </a>
+
+            <nav class="primary-nav">
+                <ul class="menu-list">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="team.html">TEAM</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="contact.html" class="active">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Contact hero banner -->
+        <section id="contact-hero" class="contact-hero">
+            <div class="container contact-hero-content">
+                <p class="eyebrow">RESERVATIONS &amp; CONCIERGE</p>
+                <h1>Contact &amp; Reservations</h1>
+                <p class="contact-hero-desc">
+                    Experience intimate 14-seat hinoki counter dining in the heart of Ginza.<br>
+                    Reservations are released on the first of each month for the following month.
+                </p>
+            </div>
+        </section>
+
+        <!-- Main contact & reservation grid section -->
+        <section id="contact-main" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Left column with Essential Information -->
+                    <div class="contact-info">
+                        <span class="eyebrow">GINZA SANCTUARY</span>
+                        <h2>Essential Information</h2>
+
+                        <div class="info-block">
+                            <h3>LOCATION</h3>
+                            <p>4-8-16 Ginza, Chuo-ku<br>Tokyo 104-0061, Japan</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>DIRECT CONCIERGE</h3>
+                            <p>+81 3-5555-0199<br>concierge@mizuki-ginza.jp</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>SEATING HOURS</h3>
+                            <p>Tuesday – Sunday</p>
+                            <span class="info-sub">First Seating: 18:00 · Second Seating: 20:30<br>Closed Mondays</span>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>DRESS CODE &amp; ETIQUETTE</h3>
+                            <span class="info-sub">
+                                Smart elegant attire; please refrain from wearing strong fragrances to preserve the delicate aroma of dashi and hinoki.
+                            </span>
+                        </div>
+                    </div>
+
+                    <!--Right column with eequest reservation form -->
+                    <div class="reservation-panel">
+                        <h2>Request Reservation</h2>
+                        <p class="form-subtitle">Counter seating confirmed within 24 hours.</p>
+
+                        <form class="reservation-form" action="#" method="post">
+                            <div class="form-group">
+                                <label for="fullname">FULL NAME</label>
+                                <input type="text" id="fullname" name="fullname" placeholder="Kenji Takahashi" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">EMAIL ADDRESS</label>
+                                <!-- Using type="email" so the browser automatically checks for a valid email address -->
+                                <input type="email" id="email" name="email" placeholder="guest@example.com" required>
+                            </div>
+
+                            <!-- I put the date and Seating Time inside a row div so Grid puts them side by side -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">DATE</label>
+                                    <input type="date" id="date" name="date" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="seating">SEATING TIME</label>
+                                    <select id="seating" name="seating">
+                                        <option value="18:00">18:00 (1st Seating)</option>
+                                        <option value="20:30">20:30 (2nd Seating)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guests">GUESTS</label>
+                                <select id="guests" name="guests">
+                                    <option value="1">1 Guest</option>
+                                    <option value="2" selected>2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                </select>
+                            </div>
+
+                            <!-- Used type="submit" so clicking it checks required fields before submitting -->
+                            <button type="submit" class="btn-gold btn-submit">REQUEST RESERVATION</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Minimalist Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <!-- Left side: logo and copyright -->
+            <div class="footer-left">
+                <a href="index.html">
+                    <img src="assets/img/logo_mizuki.png" alt="Mizuki Logo" class="footer-logo">
+                </a>
+                <p>© 2024 Mizuki Ginza. All rights reserved.</p>
+            </div>
+
+            <!-- Right side: navigation links -->
+            <nav class="footer-nav">
+                <ul class="footer-links">
+                    <li><a href="menu.html">COURSE OFFERINGS</a></li>
+                    <li><a href="contact.html">PRIVATE DINING</a></li>
+                    <li><a href="#">CANCELLATION POLICY</a></li>
+                    <li><a href="#">PRIVACY</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

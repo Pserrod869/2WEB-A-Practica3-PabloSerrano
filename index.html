@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIZUKI — Kaiseki &amp; Cuisine</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/logo_mizuki.png" type="image/png">
+</head>
+
+<body>
+    <!-- Header with circular logo on the left and centered navigation links -->
+     <!-- This section i copied it and pasted it on the other html for the exception that I changed which one was active depending on which nav you are on-->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="assets/img/logo_mizuki.png" alt="Mizuki Kaiseki & Cuisine">
+            </a>
+
+            <nav class="primary-nav">
+                <ul class="menu-list">
+                    <li><a href="index.html" class="active">HOME</a></li>
+                    <li><a href="team.html">TEAM</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero banner section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">TWO MICHELIN STARS &nbsp;/&nbsp; MIZUKI</p>
+                <h1>
+                    An intimate<br>
+                    <span>ritual of taste.</span> <!-- I put the second line in a span so I can make it italic and gold -->
+                </h1>
+                <p class="hero-lead">
+                    A culinary sanctuary where Kyoto tradition converges with contemporary culinary excellence. Crafted each evening for an unhurried gathering of fourteen guests.
+                </p>
+
+                <a href="contact.html" class="btn-light">
+                    <span>RESERVE AN EXPERIENCE</span>
+                    <!-- Inline SVG for the arrow icon so it scales cleanly and matches the text color -->
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Stats bar section -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <!-- 1. Courses stat -->
+                    <!-- I decided to use the same class for all 4 stat items so I only have to style them once in CSS -->
+                    <div class="stat-item">
+                        <h3>22 Courses</h3>
+                        <span>DAILY OMAKASE</span>
+                    </div>
+
+                    <!-- 2. Seats stat -->
+                    <div class="stat-item">
+                        <h3>14 Seats</h3>
+                        <span>HINOKI WOOD COUNTER</span>
+                    </div>
+
+                    <!-- 3. Sake stat -->
+                    <div class="stat-item">
+                        <h3>600+</h3>
+                        <span>CURATED RARE SAKES</span>
+                    </div>
+
+                    <!-- 4. Michelin stat -->
+                    <div class="stat-item">
+                        <h3>Two Stars</h3>
+                        <span>MICHELIN GUIDE TOKYO</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Origin story section -->
+        <section id="origin" class="origin-section">
+            <div class="container">
+                <div class="origin-grid">
+                    <!-- Left column with Kyoto photo and bottom captions-->
+                    <div class="origin-image">
+                        <img src="assets/img/Kyoto_image.png" alt="Historic pagoda street in Kyoto, Japan">
+                        <div class="image-meta">
+                            <span>KYOTO, JAPAN</span>
+                            <span>WHERE IT ALL BEGAN</span>
+                        </div>
+                    </div>
+
+                    <!-- Right column with story text -->
+                    <div class="origin-text">
+                        <h2>Rooted in Kyoto,<br>Refined in Ginza</h2>
+                        <p class="origin-subtitle">A quiet celebration of season, craft and Japanese hospitality.</p>
+
+                        <!-- Point 01 -->
+                        <div class="origin-block">
+                            <span class="eyebrow">01 &nbsp;/&nbsp; OUR ORIGIN</span>
+                            <p>
+                                Mizuki was conceived in an austere machiya alleyway along Kyoto's Kamo River by Chef-Patron Kenjiro Takahashi and Master Sommelier Emi Mori. Their vision was singularly ambitious: strip the Japanese gastronomic experience of performative excess to rediscover absolute, raw culinary truth.
+                            </p>
+                        </div>
+
+                        <!-- Point 02 -->
+                        <div class="origin-block">
+                            <span class="eyebrow">02 &nbsp;/&nbsp; HOW MIZUKI CAME TO LIFE</span>
+                            <p>
+                                After two decades of quiet mastery, the duo designed Mizuki Ginza as a stone-and-cedar retreat. Every service begins with Takahashi hand-slicing fish beneath the warm glow of washi lanterns, framed by a private miniature stone garden designed by seventh-generation Kyoto landscapers.
+                            </p>
+                        </div>
+
+                        <a href="team.html" class="text-link">
+                            <span>READ OUR FULL STORY</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!--Three pillars row at the bottom of the origin section -->
+                <div class="pillars-grid">
+                    <div class="pillar-item">
+                        <h3>Seasonality</h3>
+                        <p>Each ingredient, in its own season.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h3>Craft</h3>
+                        <p>Two decades of quiet mastery.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h3>Intimacy</h3>
+                        <p>Fourteen seats. An unhurried ritual.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dark quote section -->
+        <section id="quote" class="quote-section">
+            <div class="container">
+                <!-- I wrapped both texts in quote-content so I can put the vertical gold line on the left side of both -->
+                <div class="quote-content">
+                    <p class="quote-text">
+                        “We do not invent tastes. We listen to the water, the fire, and the fish, allowing each ingredient to narrate its own season.”
+                    </p>
+                    <span class="quote-author">— KENJIRO TAKAHASHI, CHEF-PATRON</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Architectural Sanctuary section -->
+        <section id="sanctuary" class="sanctuary-section">
+            <div class="container">
+                <div class="sanctuary-header">
+                    <p class="eyebrow">THE ARCHITECTURAL SANCTUARY</p>
+                    <h2>The Counter &amp; Intimate Sanctuary</h2>
+                    <p class="sanctuary-desc">
+                        Designed by renowned Kyoto architects, Mizuki is an intimate 14-seat sanctuary carved from a single 250-year-old Yoshino hinoki cypress trunk, paired with hand-troweled Oya volcanic stone walls, traditional hand-loomed tatami accents, and floor-to-ceiling glass framing a meditative dry rock garden.
+                    </p>
+                </div>
+
+                <!-- Wide restaurant interior image -->
+                <div class="sanctuary-image">
+                    <img src="assets/img/mizuki_resturant.png" alt="Mizuki interior hinoki counter and garden">
+                </div>
+
+                <!-- Three feature cards below the restaurant photo -->
+                <div class="features-grid">
+                    <!-- 1. The Counter -->
+                    <div class="feature-card">
+                        <span class="eyebrow">01 / THE COUNTER</span>
+                        <h3>250-Year Yoshino Hinoki</h3>
+                        <p>Single continuous counter planed by hand with silk-like smoothness, emitting calming scents.</p>
+                    </div>
+
+                    <!-- 2. Environmental Balance -->
+                    <div class="feature-card">
+                        <span class="eyebrow">02 / ENVIRONMENTAL BALANCE</span>
+                        <h3>Kyoto Washi &amp; Charcoal Stone</h3>
+                        <p>Acoustic harmony designed in subtle earth tones quarried from the outlying valleys of Shiga.</p>
+                    </div>
+
+                    <!-- 3. Courtyard -->
+                    <div class="feature-card">
+                        <span class="eyebrow">03 / COURTYARD</span>
+                        <h3>Private Tsubo-niwa Garden</h3>
+                        <p>A living seasonal tableau featuring centuries-old moss and maple trees illuminated by soft dusk lanterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation banner box section -->
+        <section id="reserve" class="reserve-section">
+            <div class="container">
+                <div class="reserve-card">
+                    <!-- Left side info -->
+                    <div class="reserve-info">
+                        <span class="eyebrow">JOIN OUR TABLE</span>
+                        <h2>Reserve at the Counter</h2>
+                        <p>
+                            Reservations are released on the first day of each month for the subsequent month. Due to our strictly limited 14-seat capacity, reservations are held with a small deposit.
+                        </p>
+
+                        <div class="reserve-notes">
+                            <span>
+                                <!-- Clock icon-->
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                                Seatings: 18:00 &amp; 20:45
+                            </span>
+                            <span>
+                                <!-- Info icon -->
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 16v-4M12 8h.01" />
+                                </svg>
+                                Dietary requests with 72h notice
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Right side buttons -->
+                    <div class="reserve-actions">
+                        <a href="contact.html" class="btn-gold">BOOK ONLINE VIA OMACHISE</a>
+                        <a href="tel:+81355550192" class="btn-outline">
+                            <!-- Phone icon SVG -->
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            +81 3 5555 0192
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer section-->
+    <!-- Copied it and pasted it on the other html-->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <!-- Left side: logo and copyright -->
+            <div class="footer-left">
+                <a href="index.html">
+                    <img src="assets/img/logo_mizuki.png" alt="Mizuki Logo" class="footer-logo">
+                </a>
+                <p>© 2024 Mizuki Ginza. All rights reserved.</p>
+            </div>
+
+            <!-- Right side: navigation links -->
+            <nav class="footer-nav">
+                <ul class="footer-links">
+                    <li><a href="menu.html">COURSE OFFERINGS</a></li>
+                    <li><a href="contact.html">PRIVATE DINING</a></li>
+                    <li><a href="#">CANCELLATION POLICY</a></li>
+                    <li><a href="#">PRIVACY</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
