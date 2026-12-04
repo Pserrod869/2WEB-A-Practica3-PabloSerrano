@@ -408,14 +408,41 @@ ul {
     line-height: 1.75;
 }
 
-.sanctuary-image {
+/* Sanctuary 4-photo gallery grid */
+.sanctuary-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 240px 240px 280px;
+    gap: 1.25rem;
     margin-bottom: 2rem;
 }
 
-.sanctuary-image img {
+.gallery-item {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.gallery-item img {
     width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: cover;
+}
+
+/* Photo 1 spans 2 rows on the left */
+.gallery-1 {
+    grid-row: span 2;
+}
+
+/* Photo 3 sits below photo 2 on the right */
+.gallery-3 {
+    grid-column-start: 2;
+    grid-row-start: 2;
+}
+
+/* Photo 4 spans both columns across the bottom */
+.gallery-4 {
+    grid-column: span 2;
+    grid-row-start: 3;
 }
 
 /*3 architectural feature cards */
