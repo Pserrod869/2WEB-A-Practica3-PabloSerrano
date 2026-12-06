@@ -1204,6 +1204,199 @@ ul {
     padding-block: 5.5rem;
 }
 
+/* Two-column grid: Essential Information on the left, Request Reservation form on the right */
+.contact-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 5rem;
+    align-items: start;
+}
+
+
+.contact-info h2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(1.85rem, 2.8vw, 2.3rem);
+    color: var(--text-dark);
+    margin-bottom: 2.25rem;
+}
+
+
+.info-block {
+    margin-bottom: 2rem;
+}
+
+
+.info-block h3 {
+    font-size: .58rem;
+    font-weight: 600;
+    letter-spacing: .15rem;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: .45rem;
+}
+
+.info-block p {
+    font-size: .85rem;
+    color: var(--text-dark);
+    line-height: 1.65;
+}
+
+
+.info-sub {
+    display: block;
+    font-size: .75rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-top: .25rem;
+    max-width: 40ch;
+}
+
+
+/* Right column reservation form */
+.reservation-panel h2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: clamp(1.85rem, 2.8vw, 2.3rem);
+    color: var(--text-dark);
+    margin-bottom: .35rem;
+}
+
+
+.form-subtitle {
+    font-size: .75rem;
+    color: var(--text-muted);
+    margin-bottom: 2.25rem;
+}
+
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+
+.form-group label {
+    font-size: .6rem;
+    font-weight: 600;
+    letter-spacing: .15rem;
+    text-transform: uppercase;
+    color: var(--text-dark);
+}
+
+
+/* Grouped input and select with commas so they share the exact same styling */
+.form-group input,
+.form-group select {
+    width: 100%;
+    background-color: #F2EEE7;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: .9rem 1.1rem;
+    font-family: var(--font-sans);
+    font-size: .8rem;
+    color: var(--text-dark);
+    transition: border-color .3s ease, background-color .3s ease;
+}
+
+
+.form-group input::placeholder {
+    color: #9E978E;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--gold);
+    background-color: #FFFFFF;
+}
+
+
+.btn-submit {
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    padding: 1.1rem 1.75rem;
+    margin-top: .65rem;
+    cursor: pointer; /* Makes the mouse turn into a hand so it feels clickable */
+    font-family: var(--font-sans);
+}
+
+
+/*----FOOTER-----*/
+
+
+.site-footer {
+    background-color: var(--bg-footer); /* Keeps your dark brown background */
+    color: var(--text-light);
+    padding-block: 3.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Aligns the right-side links to the bottom, matching the copyright line */
+    gap: 2rem;
+}
+
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+
+.footer-logo {
+    width: 56px;
+    height: auto;
+}
+
+
+.footer-left p {
+    font-size: .7rem;
+    color: rgba(249, 247, 243, 0.75);
+}
+
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+}
+
+
+.footer-links a {
+    font-size: .6rem;
+    font-weight: 500;
+    letter-spacing: .15rem;
+    text-transform: uppercase;
+    color: rgba(249, 247, 243, 0.85);
+    transition: color .3s ease;
+}
+
+
+.footer-links a:hover {
+    color: var(--gold-light);
+}
 
 
 
@@ -1304,5 +1497,16 @@ ul {
         padding: 1.5rem;
     }
 
-    
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2rem;
+    }
+
+
+    .footer-links {
+        gap: 1.25rem;
+    }
+
+
 }
